@@ -1,0 +1,12 @@
+Prokka
+
+
+
+conda activate prokka_env
+
+prokka /root/genome_project/BA.fasta --outdir /root/genome_project/BAannotation_output --prefix BA_annot run annotate
+
+
+mv /mnt/c/Users/pethm/Downloads/BA.fasta /root/genome_project/ move to root my project
+
+mv /root/genome_project/BAannotation_output... /mnt/c/Users/pethm/Downloads/ move to downloads

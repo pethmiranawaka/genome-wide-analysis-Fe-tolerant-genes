@@ -1,0 +1,10 @@
+Install OrthoFinder
+
+
+If you use Conda / Mamba:
+
+conda create -n orthofinder -c bioconda -c conda-forge orthofinder
+conda activate orthofinder
+
+
+orthofinder -f .
